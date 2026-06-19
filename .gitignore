@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local runtime state and private user data
+TOY/data/*.json
+TOY/data/*.tmp
+TOY/reply.mp3
+TOY/*.ics
+!TOY/example_schedule.ics
+
+# Local logs and OS/editor noise
+*.log
+.DS_Store
+.vscode/
+.idea/

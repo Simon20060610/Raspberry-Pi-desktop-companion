@@ -1,0 +1,8 @@
+PyQt5
+flask
+ics
+mediapipe
+openai
+opencv-contrib-python-headless==4.11.0.86
+pygame
+requests
